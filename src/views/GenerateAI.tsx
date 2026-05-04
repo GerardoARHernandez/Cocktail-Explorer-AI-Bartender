@@ -1,4 +1,3 @@
-import { is } from "zod/v4/locales";
 import { useAppStore } from "../stores/useAppStore";
 
 export default function GenerateAI() {
